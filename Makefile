@@ -63,7 +63,7 @@ docs: docs-frontend docs-backend
 docs-frontend:
 	$(MAKE) --directory frontend docs
 docs-backend:
-	$(MAKE) --directory frontend docs
+	$(MAKE) --directory backend docs
 
 
 .PHONY: compose-up compose-down compose-up-develop compose-down-develop
